@@ -2,7 +2,7 @@
 
 # Plugins
 agp = "9.5.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 protobuf = "0.10.1"
 ksp = "2.3.13"
 
