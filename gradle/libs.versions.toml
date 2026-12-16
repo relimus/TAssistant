@@ -6,7 +6,7 @@ kotlin = "2.4.21"
 protobuf = "0.10.1"
 ksp = "2.3.13"
 
-coreKtx = "1.19.1"
+coreKtx = "1.20.0"
 appcompat = "1.8.0"
 material = "1.14.0"
 
